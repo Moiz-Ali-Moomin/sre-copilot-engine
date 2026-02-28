@@ -1,6 +1,6 @@
 # 🚨 AI DevOps Incident Copilot
 
-[![CI/CD Pipeline](https://github.com/your-org/ai-devops-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/ai-devops-copilot/actions/workflows/ci.yml)
+[![CI/CD Pipeline](https://github.com/Moiz-Ali-Moomin/sre-copilot-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Moiz-Ali-Moomin/sre-copilot-engine/actions/workflows/ci.yml)
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-blue)
 ![Next.js 14](https://img.shields.io/badge/Next.js-14-black)
 ![FastAPI 0.110](https://img.shields.io/badge/FastAPI-0.110-009688)
@@ -128,7 +128,7 @@ The LangGraph Agent dynamically routes execution through a suite of deterministi
 
 ### 1. Bootstrap Environment
 ```bash
-git clone https://github.com/your-org/ai-devops-copilot.git
+git clone https://github.com/Moiz-Ali-Moomin/sre-copilot-engine.git
 cd ai-devops-copilot
 
 # Initialize configuration
