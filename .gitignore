@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ===== Node.js =====
+node_modules/
+.next/
+out/
+frontend/.next/
+frontend/node_modules/
+
+# ===== Environment =====
+.env
+.env.local
+.env.*.local
+
+# ===== ChromaDB =====
+chroma_data/
+backend/chroma_data/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Docker =====
+*.log
+
+# ===== Uploads =====
+backend/uploads/*
+!backend/uploads/.gitkeep
